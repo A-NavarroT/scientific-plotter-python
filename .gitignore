@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated plots
+*.png
+*.pdf
+*.svg
+
+# Local config (not tracked)
+lang.cfg
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
